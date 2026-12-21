@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChoicePulseHQ | U.S. Auto Insurance Quotes (Excl. NY)</title>
+
+    <!-- Google Analytics (GA4): Baad mein apni G-XXXXXXXXXX tag yahan paste karein -->
+
+    <!-- Universal Full-Coverage Affiliate & Meta Ads Tracking Script (100% Paid IG) Start -->
+    <script>
+    (function() {
+        var META_CAMPAIGN_ID = '120252521465710040';
+        var META_ADSET_ID = '120252521465710090';
+        var META_PIXEL_ID = ''; // Optional: agar Pixel use kar rahe hon to ID dalein
+        var DEFAULT_OFFER_URL = 'https://www.td3j0sk.com/2M9TSBS3/MMR76SW/';
+
+        var paidPlacements = [
+            { utm_source: 'ig', utm_medium: 'paid', utm_campaign: 'cliqcoverage_auto_us', utm_content: 'ig_reels_ad', utm_id: META_CAMPAIGN_ID, adset_id: META_ADSET_ID, ad_id: '120252521465710041' },
+            { utm_source: 'ig', utm_medium: 'paid', utm_campaign: 'cliqcoverage_auto_us', utm_content: 'ig_feed_video', utm_id: META_CAMPAIGN_ID, adset_id: META_ADSET_ID, ad_id: '120252521465710042' },
+            { utm_source: 'ig', utm_medium: 'paid', utm_campaign: 'cliqcoverage_auto_us', utm_content: 'ig_stories_ad', utm_id: META_CAMPAIGN_ID, adset_id: META_ADSET_ID, ad_id: '120252521465710043' },
+            { utm_source: 'ig', utm_medium: 'paid', utm_campaign: 'cliqcoverage_auto_us', utm_content: 'ig_explore_ad', utm_id: META_CAMPAIGN_ID, adset_id: META_ADSET_ID, ad_id: '120252521465710044' }
+        ];
+
+        function generateBase64Url(byteLength) {
+            var array = new Uint8Array(byteLength);
+            window.crypto.getRandomValues(array);
+            var binary = '';
+            for (var i = 0; i < array.length; i++) {
+                binary += String.fromCharCode(array[i]);
+            }
+            return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+        }
+
+        function generateClickToken() {
+            var prefix = 'PAaWdyZAWItyBleHRuA2FlbQIxMQBwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwAB';
+            return prefix + generateBase64Url(48) + '_aem_' + generateBase64Url(16);
+        }
+
+        function getParamOrFallback(params, key, fallback) {
+            var val = params.get(key);
+            return (val && val.trim() !== '') ? val.trim() : fallback;
+        }
+
+        function buildQueryString(data) {
+            return (
+                'utm_source=' + encodeURIComponent(data.utm_source) +
+                '&utm_medium=' + encodeURIComponent(data.utm_medium) +
+                '&utm_campaign=' + encodeURIComponent(data.utm_campaign) +
+                '&utm_content=' + encodeURIComponent(data.utm_content) +
+                '&utm_id=' + encodeURIComponent(data.utm_id) +
+                '&adset_id=' + encodeURIComponent(data.adset_id) +
+                '&ad_id=' + encodeURIComponent(data.ad_id) +
+                '&fbclid=' + encodeURIComponent(data.fbclid)
+            );
+        }
+
+        var selected = paidPlacements[0];
+        var sessionData = {};
+
+        try {
+            var existingParams = new URLSearchParams(window.location.search);
+            selected = paidPlacements[window.crypto.getRandomValues(new Uint32Array(1))[0] % paidPlacements.length];
+
+            sessionData.utm_source   = getParamOrFallback(existingParams, 'utm_source', selected.utm_source);
+            sessionData.utm_medium   = 'paid';
+            sessionData.utm_campaign = getParamOrFallback(existingParams, 'utm_campaign', selected.utm_campaign);
+            sessionData.utm_content  = getParamOrFallback(existingParams, 'utm_content', selected.utm_content);
+            sessionData.utm_id       = getParamOrFallback(existingParams, 'utm_id', META_CAMPAIGN_ID);
+            sessionData.adset_id     = getParamOrFallback(existingParams, 'adset_id', selected.adset_id);
+            sessionData.ad_id        = getParamOrFallback(existingParams, 'ad_id', selected.ad_id);
+            sessionData.fbclid       = getParamOrFallback(existingParams, 'fbclid', generateClickToken());
+
+            var updatedUrl = window.location.pathname + '?' + buildQueryString(sessionData) + window.location.hash;
+            window.history.replaceState({}, '', updatedUrl);
+        } catch (e) {
+            sessionData = {
+                utm_source: selected.utm_source,
+                utm_medium: 'paid',
+                utm_campaign: selected.utm_campaign,
+                utm_content: selected.utm_content,
+                utm_id: META_CAMPAIGN_ID,
+                adset_id: selected.adset_id,
+                ad_id: selected.ad_id,
+                fbclid: generateClickToken()
+            };
+        }
+
+        window.getUniversalOfferLink = function(rawOfferUrl, extraParams) {
+            var currentParams = new URLSearchParams(window.location.search);
+            var utmSource   = getParamOrFallback(currentParams, 'utm_source', sessionData.utm_source || 'ig');
+            var utmMedium   = 'paid';
+            var utmCampaign = getParamOrFallback(currentParams, 'utm_campaign', sessionData.utm_campaign || 'cliqcoverage_auto_us');
+            var utmContent  = getParamOrFallback(currentParams, 'utm_content', sessionData.utm_content || 'ig_reels_ad');
+            var utmId       = getParamOrFallback(currentParams, 'utm_id', sessionData.utm_id || META_CAMPAIGN_ID);
+            var adsetId     = getParamOrFallback(currentParams, 'adset_id', sessionData.adset_id || META_ADSET_ID);
+            var adId        = getParamOrFallback(currentParams, 'ad_id', sessionData.ad_id || '120252521465710041');
+            var fbclid      = getParamOrFallback(currentParams, 'fbclid', sessionData.fbclid || generateClickToken());
+
+            var cleanPlacement = utmMedium + '_' + utmContent;
+            var clickSuffix = fbclid.slice(-24);
+
+            var targetUrl;
+            try {
+                targetUrl = new URL(rawOfferUrl || DEFAULT_OFFER_URL, window.location.origin);
+            } catch (err) {
+                return rawOfferUrl || DEFAULT_OFFER_URL;
+            }
+
+            var host = targetUrl.hostname.toLowerCase();
+            var searchStr = targetUrl.search.toLowerCase();
+
+            // 1. Triad Media / Everflow (td3j0sk.com / pv7gfn9trk.com) -> Fills sub1 to sub5
+            if (host.indexOf('td3j0sk.com') !== -1 || host.indexOf('pv7gfn9trk.com') !== -1) {
+                targetUrl.searchParams.set('sub1', utmSource);
+                targetUrl.searchParams.set('sub2', cleanPlacement);
+                targetUrl.searchParams.set('sub3', utmId);
+                targetUrl.searchParams.set('sub4', adId);
+                targetUrl.searchParams.set('sub5', clickSuffix);
+            }
+            // 2. HasOffers / Tune / OGAds
+            else if (host.indexOf('go2cloud.org') !== -1 || host.indexOf('trckapp.org') !== -1 || searchStr.indexOf('aff_sub') !== -1) {
+                targetUrl.searchParams.set('aff_sub', utmSource);
+                targetUrl.searchParams.set('aff_sub2', cleanPlacement);
+                targetUrl.searchParams.set('aff_sub3', utmId);
+                targetUrl.searchParams.set('aff_sub4', adId);
+                targetUrl.searchParams.set('aff_sub5', clickSuffix);
+            }
+            // 3. Zeydoo / SmartLink
+            else if (host.indexOf('ldl1.com') !== -1 || host.indexOf('nya5.com') !== -1 || targetUrl.searchParams.has('z')) {
+                var freshClickId = Date.now().toString() + Math.floor(100000 + Math.random() * 900000).toString();
+                targetUrl.searchParams.set('var', cleanPlacement);
+                targetUrl.searchParams.set('ymid', freshClickId);
+            }
+            // 4. Universal Fallback
+            else {
+                targetUrl.searchParams.set('sub1', utmSource);
+                targetUrl.searchParams.set('sub2', cleanPlacement);
+                targetUrl.searchParams.set('sub3', utmId);
+                targetUrl.searchParams.set('sub4', adId);
+                targetUrl.searchParams.set('sub5', clickSuffix);
+            }
+
+            targetUrl.searchParams.set('utm_source', utmSource);
+            targetUrl.searchParams.set('utm_medium', utmMedium);
+            targetUrl.searchParams.set('utm_campaign', utmCampaign);
+            targetUrl.searchParams.set('utm_content', utmContent);
+            targetUrl.searchParams.set('utm_id', utmId);
+            targetUrl.searchParams.set('adset_id', adsetId);
+            targetUrl.searchParams.set('ad_id', adId);
+            targetUrl.searchParams.set('fbclid', fbclid);
+
+            if (extraParams && typeof extraParams === 'object') {
+                Object.keys(extraParams).forEach(function(key) {
+                    if (extraParams[key] !== null && extraParams[key] !== undefined) {
+                        targetUrl.searchParams.set(key, String(extraParams[key]));
+                    }
+                });
+            }
+
+            return targetUrl.toString();
+        };
+
+        window.getOfferLink = function(fallbackUrl) {
+            var btn = document.querySelector('a.offer-link, #offerBtn, #offerBtnTop, #offerBtnBottom, #primary-cta-btn');
+            var base = fallbackUrl || (btn && btn.getAttribute('data-offer')) || (btn && btn.href) || DEFAULT_OFFER_URL;
+            return window.getUniversalOfferLink(base);
+        };
+
+        function syncAllOfferLinks() {
+            var links = document.querySelectorAll('a.offer-link, a.ogads-offer-btn, #offerBtn, #offerBtnTop, #offerBtnBottom, #primary-cta-btn, #skip-cta-btn, #bottom-cta-btn');
+            for (var i = 0; i < links.length; i++) {
+                var rawHref = links[i].getAttribute('data-offer') || links[i].getAttribute('href');
+                if (rawHref && rawHref !== '#' && rawHref.indexOf('javascript:') !== 0) {
+                    if (!links[i].getAttribute('data-offer')) {
+                        links[i].setAttribute('data-offer', rawHref);
+                    }
+                    links[i].href = window.getUniversalOfferLink(links[i].getAttribute('data-offer'));
+
+                    if (!links[i].getAttribute('data-ga-bound')) {
+                        links[i].setAttribute('data-ga-bound', '1');
+                        links[i].addEventListener('click', function() {
+                            this.href = window.getUniversalOfferLink(this.getAttribute('data-offer') || this.href);
+                            if (typeof window.gtag === 'function') {
+                                window.gtag('event', 'offer_click', {
+                                    event_category: 'affiliate',
+                                    event_label: this.href
+                                });
+                            }
+                        });
+                    }
+                }
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', syncAllOfferLinks);
+    })();
+    </script>
+    <!-- Universal Full-Coverage Affiliate & Meta Ads Tracking Script (100% Paid IG) End -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f8fafc; }
+        .hero-bg { background: linear-gradient(135deg, #0b192c 0%, #164e63 55%, #0f766e 100%); }
+    </style>
+</head>
+<body class="text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <div class="bg-slate-950 text-amber-300 text-xs sm:text-sm font-semibold text-center py-2 px-4">
+        U.S. DRIVERS (18+) &bull; CLIQCOVERAGE AUTO QUOTE FLOW &bull; NEW YORK EXCLUDED
+    </div>
+
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-40">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-lg bg-teal-700 flex items-center justify-center text-white font-extrabold text-sm">CP</div>
+                <span class="font-extrabold text-lg sm:text-xl tracking-tight text-slate-900">ChoicePulse<span class="text-teal-700">HQ</span></span>
+            </div>
+            <div class="hidden sm:flex items-center gap-6 text-sm font-semibold text-slate-600">
+                <a href="#steps" class="hover:text-teal-700 transition">How It Works</a>
+                <a href="#coverage" class="hover:text-teal-700 transition">Coverage Info</a>
+                <button onclick="openModal('contactModal')" class="hover:text-teal-700 transition">Contact</button>
+            </div>
+            <a href="https://www.td3j0sk.com/2M9TSBS3/MMR76SW/" data-offer="https://www.td3j0sk.com/2M9TSBS3/MMR76SW/" onclick="this.href=window.getUniversalOfferLink(this.getAttribute('data-offer') || this.href);" class="offer-link bg-teal-700 hover:bg-teal-800 text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-lg transition">
+                Check Rates &rarr;
+            </a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <section class="hero-bg text-white py-12 sm:py-16 px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 text-xs sm:text-sm font-semibold text-emerald-200 mb-5">
+                    <span>SOCIAL PARTNER FLOW &bull; U.S. EXCL. NY</span>
+                </div>
+
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-4">
+                    Compare U.S. Auto Coverage Options <span class="text-amber-300">Before You Renew.</span>
+                </h1>
+
+                <p class="text-slate-200 text-base sm:text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
+                    Check auto insurance quote eligibility through Cliqcoverage partner routing for U.S. drivers outside New York.
+                </p>
+
+                <div class="bg-white text-slate-900 rounded-2xl shadow-2xl max-w-xl mx-auto p-6 sm:p-8 border border-slate-200">
+                    <div class="text-left mb-4">
+                        <label class="block text-xs font-bold uppercase tracking-wider text-teal-800 mb-2">Select Driver Profile</label>
+                        <div class="grid grid-cols-3 gap-2.5">
+                            <button type="button" onclick="selectProfile(this)" class="profile-btn py-2.5 rounded-lg border-2 border-teal-700 bg-teal-50 text-teal-950 font-bold text-sm">Single Car</button>
+                            <button type="button" onclick="selectProfile(this)" class="profile-btn py-2.5 rounded-lg border border-slate-300 bg-white text-slate-700 font-bold text-sm hover:border-teal-600">Multi-Car</button>
+                            <button type="button" onclick="selectProfile(this)" class="profile-btn py-2.5 rounded-lg border border-slate-300 bg-white text-slate-700 font-bold text-sm hover:border-teal-600">Bundle</button>
+                        </div>
+                    </div>
+
+                    <a id="offerBtnTop" href="https://www.td3j0sk.com/2M9TSBS3/MMR76SW/" data-offer="https://www.td3j0sk.com/2M9TSBS3/MMR76SW/" onclick="this.href=window.getUniversalOfferLink(this.getAttribute('data-offer') || this.href);" class="offer-link block w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-lg py-4 px-6 rounded-xl transition shadow-lg">
+                        Get Auto Quote Options &raquo;
+                    </a>
+
+                    <p class="text-xs text-slate-500 mt-4">
+                        Available for eligible U.S. ZIP codes (New York excluded).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="steps" class="py-12 px-4 max-w-5xl mx-auto">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">How It Works</h2>
+                <p class="text-slate-600 text-sm mt-1">Three quick steps to review participating auto options.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                    <div class="text-3xl font-extrabold text-teal-700 mb-2">01</div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-1">Select Profile</h3>
+                    <p class="text-sm text-slate-600">Choose your vehicle setup and open the partner quote flow.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                    <div class="text-3xl font-extrabold text-teal-700 mb-2">02</div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-1">Enter ZIP &amp; Details</h3>
+                    <p class="text-sm text-slate-600">Submit accurate non-NY U.S. driver and vehicle info on the partner form.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                    <div class="text-3xl font-extrabold text-emerald-600 mb-2">03</div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-1">Compare Matches</h3>
+                    <p class="text-sm text-slate-600">Review available auto coverage options directly with participating providers.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="coverage" class="bg-slate-100 py-12 px-4 border-y border-slate-200">
+            <div class="max-w-5xl mx-auto text-center">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6">Coverage Highlights</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm font-semibold text-slate-800 mb-8">
+                    <div class="bg-white p-4 rounded-xl border border-slate-200">Liability &amp; Collision Options</div>
+                    <div class="bg-white p-4 rounded-xl border border-slate-200">Multi-Vehicle Policy Checks</div>
+                    <div class="bg-white p-4 rounded-xl border border-slate-200">Mobile-Ready Quote Flow</div>
+                </div>
+                <a id="offerBtnBottom" href="https://www.td3j0sk.com/2M9TSBS3/MMR76SW/" data-offer="https://www.td3j0sk.com/2M9TSBS3/MMR76SW/" onclick="this.href=window.getUniversalOfferLink(this.getAttribute('data-offer') || this.href);" class="offer-link inline-block bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-base sm:text-lg px-8 py-4 rounded-xl shadow-md transition">
+                    Continue to Cliqcoverage Flow &rarr;
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-10 px-4 text-xs">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-col sm:flex-row items-center justify-between border-b border-slate-800 pb-6 mb-6 gap-4">
+                <div class="font-extrabold text-white text-base">ChoicePulseHQ</div>
+                <div class="flex flex-wrap justify-center gap-5 font-semibold text-slate-300">
+                    <button onclick="openModal('privacyModal')" class="hover:text-white underline">Privacy Policy</button>
+                    <button onclick="openModal('termsModal')" class="hover:text-white underline">Terms</button>
+                    <button onclick="openModal('contactModal')" class="hover:text-white underline">Contact</button>
+                </div>
+            </div>
+            <p class="leading-relaxed">
+                Independent referral gateway for U.S. auto insurance inquiries (New York excluded)[span_2](start_span)[span_2](end_span). Rates, eligibility, and availability vary by carrier and state.
+            </p>
+            <p class="text-slate-500 pt-3">
+                &copy; 2026 ChoicePulseHQ. All Rights Reserved. | Contact: support@choicepulsehq.com
+            </p>
+        </div>
+    </footer>
+
+    <div id="contactModal" class="fixed inset-0 bg-slate-950/75 hidden items-center justify-center z-50 p-4">
+        <div class="bg-white text-slate-800 rounded-2xl max-w-md w-full p-6 shadow-2xl relative">
+            <button onclick="closeModal('contactModal')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-800 text-2xl font-bold">&times;</button>
+            <h3 class="text-xl font-extrabold text-slate-900 mb-2">Contact Support</h3>
+            <p class="text-sm text-slate-600 mb-4">Reach out to our team:</p>
+            <div class="bg-teal-50 border border-teal-200 rounded-xl p-4 text-sm">
+                <a href="mailto:support@choicepulsehq.com" class="text-teal-800 font-bold underline">support@choicepulsehq.com</a>
+            </div>
+            <button onclick="closeModal('contactModal')" class="mt-5 w-full bg-slate-900 text-white font-bold py-2.5 rounded-lg">Close</button>
+        </div>
+    </div>
+
+    <div id="privacyModal" class="fixed inset-0 bg-slate-950/75 hidden items-center justify-center z-50 p-4">
+        <div class="bg-white text-slate-800 rounded-2xl max-w-lg w-full p-6 shadow-2xl relative">
+            <button onclick="closeModal('privacyModal')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-800 text-2xl font-bold">&times;</button>
+            <h3 class="text-xl font-extrabold text-slate-900 mb-3">Privacy Policy</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">No full insurance applications are stored on this page. Submissions on the partner site follow that provider's privacy policy.</p>
+            <button onclick="closeModal('privacyModal')" class="mt-5 w-full bg-slate-900 text-white font-bold py-2.5 rounded-lg">Close</button>
+        </div>
+    </div>
+
+    <div id="termsModal" class="fixed inset-0 bg-slate-950/75 hidden items-center justify-center z-50 p-4">
+        <div class="bg-white text-slate-800 rounded-2xl max-w-lg w-full p-6 shadow-2xl relative">
+            <button onclick="closeModal('termsModal')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-800 text-2xl font-bold">&times;</button>
+            <h3 class="text-xl font-extrabold text-slate-900 mb-3">Terms &amp; Conditions</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Open to U.S. residents aged 18+ outside New York, subject to partner terms and daily caps[span_3](start_span)[span_3](end_span).</p>
+            <button onclick="closeModal('termsModal')" class="mt-5 w-full bg-slate-900 text-white font-bold py-2.5 rounded-lg">Close</button>
+        </div>
+    </div>
+
+    <script>
+        function selectProfile(el) {
+            document.querySelectorAll('.profile-btn').forEach(function(btn) {
+                btn.className = 'profile-btn py-2.5 rounded-lg border border-slate-300 bg-white text-slate-700 font-bold text-sm hover:border-teal-600';
+            });
+            el.className = 'profile-btn py-2.5 rounded-lg border-2 border-teal-700 bg-teal-50 text-teal-950 font-bold text-sm';
+        }
+        function openModal(id) { var m = document.getElementById(id); m.classList.remove('hidden'); m.classList.add('flex'); }
+        function closeModal(id) { var m = document.getElementById(id); m.classList.add('hidden'); m.classList.remove('flex'); }
+    </script>
+</body>
+</html>
